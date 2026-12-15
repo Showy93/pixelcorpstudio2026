@@ -7,17 +7,13 @@
   body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
   a{color:var(--cyan);text-decoration:none;transition:.2s}
   a:hover{color:var(--magenta)}
-  a.logo,a.logo:hover{color:inherit}
+  a.logo,a.logo:hover{color:#fff}
 
   nav{position:sticky;top:0;z-index:100;background:rgba(11,11,20,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:14px 6%;display:flex;align-items:center;justify-content:space-between}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:1px}
-  .logo-mark{width:32px;height:32px;background:
-      linear-gradient(135deg,var(--cyan) 0 50%,transparent 50%) top left/50% 50% no-repeat,
-      linear-gradient(135deg,var(--magenta) 0 50%,transparent 50%) bottom right/50% 50% no-repeat,
-      linear-gradient(135deg,var(--cyan) 0 50%,transparent 50%) top right/50% 50% no-repeat,
-      linear-gradient(135deg,var(--magenta) 0 50%,transparent 50%) bottom left/50% 50% no-repeat;border-radius:6px}
-  .logo span:first-of-type{color:#fff}
-  .logo span:last-of-type{color:var(--cyan)}
+  .logo,.flogo{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:1px;color:#fff;white-space:nowrap}
+  .logo svg,.flogo svg{width:32px;height:32px;flex:none}
+  .logo em,.flogo em{font-style:normal;color:var(--cyan)}
+  @media(max-width:760px){.logo,.flogo{font-size:17px;gap:8px}.logo svg,.flogo svg{width:28px;height:28px}}
   nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
   nav ul a{color:var(--muted)}
   nav ul a:hover{color:#fff}
@@ -71,8 +67,7 @@
   .contact-card p, .contact-card a{color:var(--muted);font-size:14px}
 
   footer{border-top:1px solid var(--border);padding:40px 6%;text-align:center;color:var(--muted);font-size:13.5px;background:var(--bg2)}
-  footer .flogo{margin-bottom:14px;font-weight:900;letter-spacing:1px;color:#fff;font-size:18px}
-  footer .flogo span{color:var(--cyan)}
+  footer .flogo{margin-bottom:14px}
   footer .legal-info{margin:14px auto;max-width:640px;font-size:12.5px;opacity:.85;line-height:1.7}
   footer .links{margin:14px 0;display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
   footer .links a{color:var(--muted)}
